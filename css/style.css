@@ -1,0 +1,207 @@
+:root {
+    --bg-color: #F4F9FF;
+    --header-bg: #E3F2FD;
+    --border-color: #BBDEFB;
+    --text-dark: #1E3A8A;
+    --text-light: #3B82F6;
+    --card-bg: #FFFFFF;
+} /* CORRECCIÓN: Faltaba cerrar esta llave */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.circle-img {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--border-color);
+}
+
+.circle-img.small {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+/* --- DISEÑO MÓVIL --- */
+
+.main-header {
+    background-color: var(--header-bg);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.logos {
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+    object-fit: cover; 
+    background-color: #FFFFFF;
+    border: 2px solid var(--border-color);
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin: 0 10px;
+    font-weight: 500;
+}
+
+.main-nav a:hover {
+    color: var(--text-light);
+}
+
+.hero {
+    background-color: var(--header-bg);
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.hero h1 {
+    font-size: 2rem;
+}
+
+.hero-image-container img {
+    width: 200px;
+    height: 200px;
+}
+
+.intro {
+    background-color: var(--header-bg);
+    padding: 30px 20px;
+    text-align: center;
+    font-style: italic;
+    border-bottom: 2px solid var(--border-color);
+}
+
+.resources-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* CORRECCIÓN: Se eliminó el "+" que estaba aquí por error */
+    padding: 20px;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.resource-card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 6px rgba(187, 222, 251, 0.3);
+}
+
+.main-footer {
+    padding: 30px;
+    text-align: center;
+    background-color: var(--header-bg);
+    border-top: 2px solid var(--border-color);
+    margin-top: 20px;
+}
+
+/* --- ESTILOS DE LOS ICONOS SOCIALES --- */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Separación entre los iconos */
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #1E3A8A; /* Color negro base para los iconos */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px; /* Ancho uniforme para los contenedores */
+    height: 45px; /* Alto uniforme */
+    transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.1); /* Pequeño efecto al pasar el mouse */
+}
+
+/* Facebook: Círculo con borde negro */
+.social-icons a .fa-facebook-f {
+    border: 2px solid #1E3A8A;
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+/* Instagram: Sin borde circular, ajustamos el tamaño para que coincida */
+.social-icons a .fa-instagram {
+    font-size: 2.2rem; 
+}
+
+/* Twitter: Círculo negro sólido con pájaro blanco */
+.social-icons a .fa-twitter {
+    background-color: #1E3A8A;
+    color: #fff;
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+
+/* --- PANTALLAS MÁS GRANDES --- */
+@media (min-width: 768px) {
+    .main-header {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 20px 50px;
+    }
+
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 50px;
+    }
+
+    .hero-content {
+        flex: 1;
+    }
+
+    .resources-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 40px 50px;
+    }
+}
+/* CORRECCIÓN: Se eliminó una llave extra "}" que estaba al final del documento */
