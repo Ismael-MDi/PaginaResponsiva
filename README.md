@@ -1,3 +1,6 @@
+## Link de página de prueba
+https://recursosdigitalesedupagresp.netlify.app/
+
 Página web estática y responsiva desarrollada como práctica de maquetación para la carrera de Ingeniería en Informática (Instituto Tecnológico del Valle de Oaxaca).
 Este proyecto es una *landing page* informativa sobre herramientas de aprendizaje virtual. El objetivo principal fue replicar un *wireframe* específico, asegurando que la interfaz se adapte perfectamente a cualquier dispositivo (celulares, tablets y pantallas de escritorio) utilizando un enfoque **Mobile-First**.
 
